@@ -33,8 +33,8 @@ I’m **Piyush Kumar**, a student and web developer from **Bihar, India**.
 ## GitHub Stats
  
 <p align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=THEPIYUSHKUMAR85&show_icons=true&theme=default&bg_color=ffffff&title_color=3b5bdb&icon_color=3b5bdb&border_color=e2e8f0&border_radius=12" alt="Piyush’s GitHub stats" />
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=THEPIYUSHKUMAR85&layout=compact&theme=default&bg_color=ffffff&title_color=3b5bdb&border_color=e2e8f0&border_radius=12" alt="Piyush’s top languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=THEPIYUSHKUMAR85&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=00f5d4&icon_color=b57bee&border_color=7b2cbf&border_radius=12" alt="Piyush’s GitHub stats" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=THEPIYUSHKUMAR85&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=00f5d4&border_color=7b2cbf&border_radius=12" alt="Piyush’s top languages" />
 </p>
  
 ## Featured Projects
