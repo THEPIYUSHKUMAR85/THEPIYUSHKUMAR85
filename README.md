@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="./banner-pro.svg" alt="Piyush Kumar, Student and Web Developer from Bihar, India" width="100%" />
+<img src="./banner.svg" alt="Piyush Kumar, Student and Web Developer from Bihar, India" width="100%" />
  
 </div>
  
